@@ -1,0 +1,14 @@
+# Arquivo .gitignore
+
+# Ignorar a pasta de código-fonte e tudo que estiver dentro dela
+src/
+
+# Ignorar o arquivo de configuração do Maven
+pom.xml
+
+# Bônus: Pastas comuns geradas pelo Maven e IDEs que é bom ignorar
+target/
+.mvn/
+*.log
+.idea/
+*.iml
